@@ -1,0 +1,26 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+   align-items: center;
+   flex-direction: column;
+   gap: 30px;
+}
+#box1{
+    height: 400px;
+    width: 400px;
+    margin-top: 50px;
+    background-color:rgb(255, 120, 110);
+}
+button{
+    padding: 17px 35px;
+    background-color: crimson;
+    border: none;
+    border-radius: 10px;
+}
+button:active{
+    scale:0.91;
+}
